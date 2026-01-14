@@ -1,4 +1,4 @@
-# OrderFlow - E-commerce Backend Services
+# Orderflow - E-commerce Backend Services
 
 A robust e-commerce microservices system for managing product inventory and order processing with batch tracking and expiry date management.
 
